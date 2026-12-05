@@ -8,8 +8,10 @@ import gallery1 from "@/assets/bioimage1.jpeg";
 import gallery2 from "@/assets/bioimage2.jpeg";
 import gallery3 from "@/assets/bioimage3.jpeg";
 import gallery4 from "@/assets/bioimage4.jpeg";
+import gallery5 from "@/assets/bioimage5.jpeg";
 
 const images = [
+  { src: gallery5, alt: "Brijes Pansuriya in a grey suit" },
   { src: gallery3, alt: "Brijes Pansuriya in a black suit at a BNI Quantum event" },
   { src: gallery1, alt: "Brijes Pansuriya portrait in a striped shirt" },
   { src: gallery4, alt: "Brijes Pansuriya at the LEPDO office desk" },
